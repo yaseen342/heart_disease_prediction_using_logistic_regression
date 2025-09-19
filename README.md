@@ -1,0 +1,2 @@
+# heart_disease_prediction_using_logistic_regression
+Machine Learning project to predict heart disease using Logistic Regression
